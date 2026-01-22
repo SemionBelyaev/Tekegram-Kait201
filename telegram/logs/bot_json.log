@@ -1,0 +1,45 @@
+{"timestamp": "2025-12-26 21:09:15", "level": "INFO", "module": "vk_analytics_bot", "message": "[SYSTEM] ======================================================================"}
+{"timestamp": "2025-12-26 21:09:15", "level": "INFO", "module": "vk_analytics_bot", "message": "[SYSTEM] 🚀 VK ANALYTICS BOT ЗАПУЩЕН"}
+{"timestamp": "2025-12-26 21:09:15", "level": "INFO", "module": "vk_analytics_bot", "message": "[SYSTEM] 📅 Дата запуска: 2025-12-26 21:09:15"}
+{"timestamp": "2025-12-26 21:09:15", "level": "INFO", "module": "vk_analytics_bot", "message": "[SYSTEM] 🖥️  Платформа: win32"}
+{"timestamp": "2025-12-26 21:09:15", "level": "INFO", "module": "vk_analytics_bot", "message": "[SYSTEM] 🐍 Python: 3.13.3"}
+{"timestamp": "2025-12-26 21:09:15", "level": "INFO", "module": "vk_analytics_bot", "message": "[SYSTEM] 📁 Директория логов: C:\Users\Семён\Desktop\telegram\logs"}
+{"timestamp": "2025-12-26 21:09:15", "level": "INFO", "module": "vk_analytics_bot", "message": "[SYSTEM] ======================================================================"}
+{"timestamp": "2025-12-26 21:09:15", "level": "INFO", "module": "vk_analytics_bot", "message": "SYSTEM_START"}
+{"timestamp": "2025-12-26 21:09:15", "level": "INFO", "module": "vk_analytics_bot", "message": "[SYSTEM] ✅ Боты инициализированы успешно"}
+{"timestamp": "2025-12-26 21:09:15", "level": "INFO", "module": "vk_analytics_bot", "message": "[SYSTEM] Бот запущен и готов к работе"}
+{"timestamp": "2025-12-26 21:09:36", "level": "INFO", "module": "vk_analytics_bot", "message": "[USER] @semion1678 (722849114): command - start/help"}
+{"timestamp": "2025-12-26 21:09:36", "level": "INFO", "module": "vk_analytics_bot", "message": "Новый пользователь: @semion1678 (ID: 722849114)"}
+{"timestamp": "2025-12-26 21:09:39", "level": "INFO", "module": "vk_analytics_bot", "message": "[USER] @semion1678 (722849114): message_received - 📊 Анализ активности"}
+{"timestamp": "2025-12-26 21:09:39", "level": "INFO", "module": "vk_analytics_bot", "message": "[USER] @semion1678 (722849114): action - start_analysis"}
+{"timestamp": "2025-12-26 21:10:23", "level": "INFO", "module": "vk_analytics_bot", "message": "[USER] @semion1678 (722849114): message_received - https://vk.com/idlinkinpark"}
+{"timestamp": "2025-12-26 21:10:23", "level": "INFO", "module": "vk_analytics_bot", "message": "[USER] @semion1678 (722849114): input - group: https://vk.com/idlinkinpark"}
+{"timestamp": "2025-12-26 21:10:24", "level": "INFO", "module": "vk_analytics_bot", "message": "resolve_vk_id: разрешено 'idlinkinpark' -> 89817795"}
+{"timestamp": "2025-12-26 21:10:32", "level": "INFO", "module": "vk_analytics_bot", "message": "[USER] @semion1678 (722849114): message_received - https://vk.com/kait_20_official"}
+{"timestamp": "2025-12-26 21:10:32", "level": "INFO", "module": "vk_analytics_bot", "message": "[USER] @semion1678 (722849114): input - group: https://vk.com/kait_20_official"}
+{"timestamp": "2025-12-26 21:10:32", "level": "INFO", "module": "vk_analytics_bot", "message": "resolve_vk_id: разрешено 'kait_20_official' -> -173208026"}
+{"timestamp": "2025-12-26 21:10:32", "level": "INFO", "module": "vk_analytics_bot", "message": "[USER] @semion1678 (722849114): group_resolved - id: -173208026"}
+{"timestamp": "2025-12-26 21:10:37", "level": "INFO", "module": "vk_analytics_bot", "message": "[USER] @semion1678 (722849114): message_received - https://vk.com/idlinkinpark"}
+{"timestamp": "2025-12-26 21:10:37", "level": "INFO", "module": "vk_analytics_bot", "message": "[USER] @semion1678 (722849114): input - user: https://vk.com/idlinkinpark"}
+{"timestamp": "2025-12-26 21:10:37", "level": "INFO", "module": "vk_analytics_bot", "message": "[USER] @semion1678 (722849114): user_resolved - id: 89817795"}
+{"timestamp": "2025-12-26 21:10:37", "level": "INFO", "module": "vk_analytics_bot", "message": "[USER] @semion1678 (722849114): analyze_start - group:-173208026, user:89817795"}
+{"timestamp": "2025-12-26 21:10:37", "level": "INFO", "module": "vk_analytics_bot", "message": "Начало анализа активности: user=89817795, group=-173208026"}
+{"timestamp": "2025-12-26 21:10:39", "level": "INFO", "module": "vk_analytics_bot", "message": "Получено 20 постов за 1.169s"}
+{"timestamp": "2025-12-26 21:10:48", "level": "ERROR", "module": "vk_analytics_bot", "message": "Performance: post_checks took 8.637s"}
+{"timestamp": "2025-12-26 21:10:48", "level": "ERROR", "module": "vk_analytics_bot", "message": "Performance: full_analysis took 11.036s"}
+{"timestamp": "2025-12-26 21:10:48", "level": "INFO", "module": "vk_analytics_bot", "message": "[USER] @semion1678 (722849114): analyze_complete - time:11.0s, likes:1, reposts:0"}
+{"timestamp": "2026-01-22 16:43:28", "level": "INFO", "module": "vk_analytics_bot", "message": "[SYSTEM] ======================================================================"}
+{"timestamp": "2026-01-22 16:43:28", "level": "INFO", "module": "vk_analytics_bot", "message": "[SYSTEM] 🚀 VK ANALYTICS BOT ЗАПУЩЕН"}
+{"timestamp": "2026-01-22 16:43:28", "level": "INFO", "module": "vk_analytics_bot", "message": "[SYSTEM] 📅 Дата запуска: 2026-01-22 16:43:28"}
+{"timestamp": "2026-01-22 16:43:28", "level": "INFO", "module": "vk_analytics_bot", "message": "[SYSTEM] 🖥️  Платформа: win32"}
+{"timestamp": "2026-01-22 16:43:28", "level": "INFO", "module": "vk_analytics_bot", "message": "[SYSTEM] 🐍 Python: 3.13.3"}
+{"timestamp": "2026-01-22 16:43:28", "level": "INFO", "module": "vk_analytics_bot", "message": "[SYSTEM] 📁 Директория логов: C:\Users\Семён\Desktop\telegram\logs"}
+{"timestamp": "2026-01-22 16:43:28", "level": "INFO", "module": "vk_analytics_bot", "message": "[SYSTEM] ======================================================================"}
+{"timestamp": "2026-01-22 16:43:28", "level": "INFO", "module": "vk_analytics_bot", "message": "SYSTEM_START"}
+{"timestamp": "2026-01-22 16:43:28", "level": "INFO", "module": "vk_analytics_bot", "message": "[SYSTEM] ✅ Боты инициализированы успешно"}
+{"timestamp": "2026-01-22 16:43:28", "level": "INFO", "module": "vk_analytics_bot", "message": "[SYSTEM] Бот запущен и готов к работе"}
+{"timestamp": "2026-01-22 16:44:18", "level": "INFO", "module": "vk_analytics_bot", "message": "[USER] @semion1678 (722849114): message_received - 📊 Анализ активности"}
+{"timestamp": "2026-01-22 16:44:18", "level": "INFO", "module": "vk_analytics_bot", "message": "[USER] @semion1678 (722849114): action - start_analysis"}
+{"timestamp": "2026-01-22 16:44:29", "level": "INFO", "module": "vk_analytics_bot", "message": "[USER] @semion1678 (722849114): message_received - https://vk.com/idlinkinpark"}
+{"timestamp": "2026-01-22 16:44:29", "level": "INFO", "module": "vk_analytics_bot", "message": "[USER] @semion1678 (722849114): input - group: https://vk.com/idlinkinpark"}
+{"timestamp": "2026-01-22 16:44:30", "level": "INFO", "module": "vk_analytics_bot", "message": "resolve_vk_id: разрешено 'idlinkinpark' -> 89817795"}

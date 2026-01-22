@@ -1,0 +1,39 @@
+2025-12-26 21:09:15.135 | INFO     | vk_analytics_bot     | PID:1232 | Thread:MainThread | [SYSTEM] ======================================================================
+2025-12-26 21:09:15.135 | INFO     | vk_analytics_bot     | PID:1232 | Thread:MainThread | [SYSTEM] 🚀 VK ANALYTICS BOT ЗАПУЩЕН
+2025-12-26 21:09:15.136 | INFO     | vk_analytics_bot     | PID:1232 | Thread:MainThread | [SYSTEM] 📅 Дата запуска: 2025-12-26 21:09:15
+2025-12-26 21:09:15.136 | INFO     | vk_analytics_bot     | PID:1232 | Thread:MainThread | [SYSTEM] 🖥️  Платформа: win32
+2025-12-26 21:09:15.136 | INFO     | vk_analytics_bot     | PID:1232 | Thread:MainThread | [SYSTEM] 🐍 Python: 3.13.3
+2025-12-26 21:09:15.137 | INFO     | vk_analytics_bot     | PID:1232 | Thread:MainThread | [SYSTEM] 📁 Директория логов: C:\Users\Семён\Desktop\telegram\logs
+2025-12-26 21:09:15.137 | INFO     | vk_analytics_bot     | PID:1232 | Thread:MainThread | [SYSTEM] ======================================================================
+2025-12-26 21:09:15.137 | INFO     | vk_analytics_bot     | PID:1232 | Thread:MainThread | SYSTEM_START
+2025-12-26 21:09:15.138 | INFO     | vk_analytics_bot     | PID:1232 | Thread:MainThread | [SYSTEM] ✅ Боты инициализированы успешно
+2025-12-26 21:09:15.140 | INFO     | vk_analytics_bot     | PID:1232 | Thread:MainThread | [SYSTEM] Бот запущен и готов к работе
+2025-12-26 21:09:36.605 | INFO     | vk_analytics_bot     | PID:1232 | Thread:MainThread | [USER] @semion1678 (722849114): command - start/help
+2025-12-26 21:09:36.932 | INFO     | vk_analytics_bot     | PID:1232 | Thread:MainThread | Новый пользователь: @semion1678 (ID: 722849114)
+2025-12-26 21:09:39.192 | INFO     | vk_analytics_bot     | PID:1232 | Thread:MainThread | [USER] @semion1678 (722849114): message_received - 📊 Анализ активности
+2025-12-26 21:09:39.193 | INFO     | vk_analytics_bot     | PID:1232 | Thread:MainThread | [USER] @semion1678 (722849114): action - start_analysis
+2025-12-26 21:10:23.253 | INFO     | vk_analytics_bot     | PID:1232 | Thread:MainThread | [USER] @semion1678 (722849114): message_received - https://vk.com/idlinkinpark
+2025-12-26 21:10:23.253 | INFO     | vk_analytics_bot     | PID:1232 | Thread:MainThread | [USER] @semion1678 (722849114): input - group: https://vk.com/idlinkinpark
+2025-12-26 21:10:23.253 | DEBUG    | vk_analytics_bot     | PID:1232 | Thread:MainThread | extract_screen_name: 'https://vk.com/idlinkinpark' -> 'idlinkinpark' (0.000s)
+2025-12-26 21:10:23.470 | DEBUG    | vk_analytics_bot     | PID:1232 | Thread:MainThread | resolve_vk_id: кэш MISS для 'idlinkinpark'
+2025-12-26 21:10:24.041 | INFO     | vk_analytics_bot     | PID:1232 | Thread:MainThread | resolve_vk_id: разрешено 'idlinkinpark' -> 89817795
+2025-12-26 21:10:32.186 | INFO     | vk_analytics_bot     | PID:1232 | Thread:MainThread | [USER] @semion1678 (722849114): message_received - https://vk.com/kait_20_official
+2025-12-26 21:10:32.187 | INFO     | vk_analytics_bot     | PID:1232 | Thread:MainThread | [USER] @semion1678 (722849114): input - group: https://vk.com/kait_20_official
+2025-12-26 21:10:32.187 | DEBUG    | vk_analytics_bot     | PID:1232 | Thread:MainThread | extract_screen_name: 'https://vk.com/kait_20_official' -> 'kait_20_official' (0.000s)
+2025-12-26 21:10:32.278 | DEBUG    | vk_analytics_bot     | PID:1232 | Thread:MainThread | resolve_vk_id: кэш MISS для 'kait_20_official'
+2025-12-26 21:10:32.378 | INFO     | vk_analytics_bot     | PID:1232 | Thread:MainThread | resolve_vk_id: разрешено 'kait_20_official' -> -173208026
+2025-12-26 21:10:32.378 | INFO     | vk_analytics_bot     | PID:1232 | Thread:MainThread | [USER] @semion1678 (722849114): group_resolved - id: -173208026
+2025-12-26 21:10:37.530 | INFO     | vk_analytics_bot     | PID:1232 | Thread:MainThread | [USER] @semion1678 (722849114): message_received - https://vk.com/idlinkinpark
+2025-12-26 21:10:37.530 | INFO     | vk_analytics_bot     | PID:1232 | Thread:MainThread | [USER] @semion1678 (722849114): input - user: https://vk.com/idlinkinpark
+2025-12-26 21:10:37.530 | DEBUG    | vk_analytics_bot     | PID:1232 | Thread:MainThread | extract_screen_name: 'https://vk.com/idlinkinpark' -> 'idlinkinpark' (0.000s)
+2025-12-26 21:10:37.605 | DEBUG    | vk_analytics_bot     | PID:1232 | Thread:MainThread | resolve_vk_id: кэш HIT для 'idlinkinpark' -> 89817795
+2025-12-26 21:10:37.606 | INFO     | vk_analytics_bot     | PID:1232 | Thread:MainThread | [USER] @semion1678 (722849114): user_resolved - id: 89817795
+2025-12-26 21:10:37.713 | INFO     | vk_analytics_bot     | PID:1232 | Thread:MainThread | [USER] @semion1678 (722849114): analyze_start - group:-173208026, user:89817795
+2025-12-26 21:10:37.714 | INFO     | vk_analytics_bot     | PID:1232 | Thread:MainThread | Начало анализа активности: user=89817795, group=-173208026
+2025-12-26 21:10:38.216 | DEBUG    | vk_analytics_bot     | PID:1232 | Thread:MainThread | Информация получена: user='Ivan Arestov', group='КАИТ № 20 | Колледж автоматизации и ИТ № 20'
+2025-12-26 21:10:38.216 | DEBUG    | vk_analytics_bot     | PID:1232 | Thread:MainThread | Performance: get_user_group_info took 0.502s
+2025-12-26 21:10:39.385 | INFO     | vk_analytics_bot     | PID:1232 | Thread:MainThread | Получено 20 постов за 1.169s
+2025-12-26 21:10:48.023 | ERROR    | vk_analytics_bot     | PID:1232 | Thread:MainThread | Performance: post_checks took 8.637s
+2025-12-26 21:10:48.750 | DEBUG    | vk_analytics_bot     | PID:1232 | Thread:MainThread | DOCX файл удален: vk_analysis_20251226_211048.docx
+2025-12-26 21:10:48.750 | ERROR    | vk_analytics_bot     | PID:1232 | Thread:MainThread | Performance: full_analysis took 11.036s
+2025-12-26 21:10:48.751 | INFO     | vk_analytics_bot     | PID:1232 | Thread:MainThread | [USER] @semion1678 (722849114): analyze_complete - time:11.0s, likes:1, reposts:0

@@ -1,0 +1,2 @@
+2025-12-26 21:10:48.023 | ERROR    | vk_analytics_bot     | PID:1232 | Thread:MainThread | Performance: post_checks took 8.637s
+2025-12-26 21:10:48.750 | ERROR    | vk_analytics_bot     | PID:1232 | Thread:MainThread | Performance: full_analysis took 11.036s

@@ -1,0 +1,17 @@
+2026-01-22 16:43:28.206 | INFO     | vk_analytics_bot     | PID:476 | Thread:MainThread | [SYSTEM] ======================================================================
+2026-01-22 16:43:28.208 | INFO     | vk_analytics_bot     | PID:476 | Thread:MainThread | [SYSTEM] 🚀 VK ANALYTICS BOT ЗАПУЩЕН
+2026-01-22 16:43:28.209 | INFO     | vk_analytics_bot     | PID:476 | Thread:MainThread | [SYSTEM] 📅 Дата запуска: 2026-01-22 16:43:28
+2026-01-22 16:43:28.210 | INFO     | vk_analytics_bot     | PID:476 | Thread:MainThread | [SYSTEM] 🖥️  Платформа: win32
+2026-01-22 16:43:28.211 | INFO     | vk_analytics_bot     | PID:476 | Thread:MainThread | [SYSTEM] 🐍 Python: 3.13.3
+2026-01-22 16:43:28.211 | INFO     | vk_analytics_bot     | PID:476 | Thread:MainThread | [SYSTEM] 📁 Директория логов: C:\Users\Семён\Desktop\telegram\logs
+2026-01-22 16:43:28.212 | INFO     | vk_analytics_bot     | PID:476 | Thread:MainThread | [SYSTEM] ======================================================================
+2026-01-22 16:43:28.213 | INFO     | vk_analytics_bot     | PID:476 | Thread:MainThread | SYSTEM_START
+2026-01-22 16:43:28.214 | INFO     | vk_analytics_bot     | PID:476 | Thread:MainThread | [SYSTEM] ✅ Боты инициализированы успешно
+2026-01-22 16:43:28.224 | INFO     | vk_analytics_bot     | PID:476 | Thread:MainThread | [SYSTEM] Бот запущен и готов к работе
+2026-01-22 16:44:18.920 | INFO     | vk_analytics_bot     | PID:476 | Thread:MainThread | [USER] @semion1678 (722849114): message_received - 📊 Анализ активности
+2026-01-22 16:44:18.921 | INFO     | vk_analytics_bot     | PID:476 | Thread:MainThread | [USER] @semion1678 (722849114): action - start_analysis
+2026-01-22 16:44:29.841 | INFO     | vk_analytics_bot     | PID:476 | Thread:MainThread | [USER] @semion1678 (722849114): message_received - https://vk.com/idlinkinpark
+2026-01-22 16:44:29.841 | INFO     | vk_analytics_bot     | PID:476 | Thread:MainThread | [USER] @semion1678 (722849114): input - group: https://vk.com/idlinkinpark
+2026-01-22 16:44:29.842 | DEBUG    | vk_analytics_bot     | PID:476 | Thread:MainThread | extract_screen_name: 'https://vk.com/idlinkinpark' -> 'idlinkinpark' (0.000s)
+2026-01-22 16:44:29.918 | DEBUG    | vk_analytics_bot     | PID:476 | Thread:MainThread | resolve_vk_id: кэш MISS для 'idlinkinpark'
+2026-01-22 16:44:30.987 | INFO     | vk_analytics_bot     | PID:476 | Thread:MainThread | resolve_vk_id: разрешено 'idlinkinpark' -> 89817795

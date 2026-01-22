@@ -1,0 +1,5 @@
+python-dotenv==1.0.0
+pyTelegramBotAPI==4.14.0
+vk-api==11.9.9
+python-docx==0.8.11
+psutil==5.9.6
